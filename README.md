@@ -293,9 +293,5 @@ The agent handles the core support flows end to end by voice:
 
 ## Author
 
-**Md. Shahanur Zilane**, Machine Learning & AI Engineer
-
-- GitHub: [ZilanAlvi](https://github.com/ZilanAlvi)
-- LinkedIn: [zilane](https://www.linkedin.com/in/zilane)
-
+**Md. Shahanur Zilane**
 If you find this project useful, consider giving it a ⭐.
